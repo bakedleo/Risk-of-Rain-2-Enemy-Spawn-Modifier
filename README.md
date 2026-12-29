@@ -1,6 +1,6 @@
 # Risk of Rain 2 Enemy Spawn Modifier
 
-A BepInEx mod that sets a separate enemy spawn rate for each difficulty. See [package/README.md](package/README.md) for the settings.
+A BepInEx mod that multiplies how many monsters spawn, with a separate setting for each difficulty. See [package/README.md](package/README.md) for the settings.
 
 ## Build
 

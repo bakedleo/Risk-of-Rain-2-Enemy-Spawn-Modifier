@@ -1,7 +1,7 @@
 {
   "name": "EnemySpawnModifier",
-  "version_number": "1.0.0",
+  "version_number": "1.1.0",
   "website_url": "https://github.com/bakedleo/Risk-of-Rain-2-Enemy-Spawn-Modifier",
-  "description": "Set how many enemies spawn on each difficulty: Drizzle, Rainstorm, Monsoon and Eclipse.",
+  "description": "Multiply how many monsters spawn on each difficulty. Set it in the lobby. Only the host needs the mod.",
   "dependencies": ["bbepis-BepInExPack-5.4.2122"]
 }
